@@ -211,11 +211,10 @@ ChatGPT 充值、ChatGPT 代充、ChatGPT Plus 充值、ChatGPT Plus 代充、Ch
 
 本系列按平台拆成独立仓库，方便按需查阅（均为公开笔记，持续更新）：
 
-- **[ChatGPT 代充渠道挑选笔记](https://github.com/911kakakaka-jpg/chatgpt-daichong-guide)** —— 核价标准、验收清单与风险规避
-- **[Claude Pro / Max 国内充值笔记](https://github.com/911kakakaka-jpg/claude-pro-recharge-guide)** —— 档位差异与支付方式对比
-- **[Claude Pro / Max 代充指南](https://github.com/911kakakaka-jpg/claude-daichong-guide)** —— 自助开通、账号体检与风控说明
-- **[Google AI Pro 国内充值笔记](https://github.com/911kakakaka-jpg/gemini-advanced-recharge-guide)** —— 套餐对比与开通流程
-- **[Grok 代充指南](https://github.com/911kakakaka-jpg/grok-daichong-guide)** —— 五档价格与自助开通
+- **[ChatGPT 代充渠道挑选笔记](https://github.com/911kkkaaa-hue/chatgpt-daichong-guide)** —— 核价标准、验收清单与风险规避
+- **[Claude Pro / Max 国内充值笔记](https://github.com/911kkkaaa-hue/claude-pro-recharge-guide)** —— 档位差异与支付方式对比
+- **[Google AI Pro 国内充值笔记](https://github.com/911kkkaaa-hue/gemini-advanced-recharge-guide)** —— 套餐对比与开通流程
+- **[Grok 代充指南](https://github.com/911kkkaaa-hue/grok-daichong-guide)** —— 五档价格与自助开通
 
 ---
 
